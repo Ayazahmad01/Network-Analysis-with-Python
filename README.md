@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="docs/project-cover.svg" alt="Network Analysis with Python project cover" width="100%">
+</div>
+
 # Network Analysis with Python
 
 **Data science labs 12–13 | Graph analysis and community detection**
